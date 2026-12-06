@@ -1,0 +1,1204 @@
+{
+  "id": "digital-oportunities",
+  "title": "digital-oportunities",
+  "nodes": {
+    "n3": {
+      "id": "n3",
+      "label": "IAméricas",
+      "x": -990,
+      "y": -704,
+      "parentId": "n2",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n4t",
+          "label": "Programa IAméricas",
+          "content": "<h4>What it does</h4><p>Promotes the competitive, responsible and ethical use of Artificial Intelligence. Helps organizations adopt AI tools, mitigate biases and manage carbon footprints through training, self-assessment frameworks and specialized resources.</p><h4>Target audience</h4><p>Startups, micro-enterprises and SMEs (MiPyMEs) across Latin America and the Caribbean.</p><h4>Integrations &amp; partnerships</h4><p>Developed in collaboration with BID Lab, operating in countries like Chile, Uruguay, Ecuador, Mexico, Colombia and Brazil.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n5l",
+          "url": "https://iamericas.ai",
+          "linkText": "iamericas.ai",
+          "label": "iamericas.ai",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n6": {
+      "id": "n6",
+      "label": "Lista Robinson",
+      "x": -990,
+      "y": -616,
+      "parentId": "n2",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n7t",
+          "label": "Servicio Lista Robinson",
+          "content": "<h4>What it does</h4><p>Advertising exclusion and opt-out service. Protects user privacy by letting individuals opt out of targeted commercial advertising, helping companies comply with data protection laws.</p><h4>Target audience</h4><p>Consumers who want fewer unsolicited commercial communications, and companies verifying compliance for marketing campaigns.</p><h4>Integrations &amp; partnerships</h4><p>Regulated under Spanish data privacy guidelines; managed by Adigital as a foundational self-regulation tool.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n8l",
+          "url": "https://listarobinson.es",
+          "linkText": "listarobinson.es",
+          "label": "listarobinson.es",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n9": {
+      "id": "n9",
+      "label": "Transparencia Alg.",
+      "x": -990,
+      "y": -528,
+      "parentId": "n2",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n10t",
+          "label": "Certificación Transparencia Algorítmica",
+          "content": "<h4>What it does</h4><p>Evaluates and certifies automated decision-making processes and risk-mitigation frameworks in AI systems, ensuring accountability and readiness for emerging EU regulations.</p><h4>Target audience</h4><p>Organizations and businesses implementing AI and automated technologies that want to build customer trust.</p><h4>Integrations &amp; partnerships</h4><p>Issued through Adigital's specialized initiative frameworks to match upcoming European technology governance mandates. Managed via Digital Standards.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n11l",
+          "url": "https://digitalstandards.io",
+          "linkText": "digitalstandards.io",
+          "label": "digitalstandards.io",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n12": {
+      "id": "n12",
+      "label": "Acelera Pyme",
+      "x": -990,
+      "y": -440,
+      "parentId": "n2",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n13t",
+          "label": "Programa Oficina Acelera Pyme",
+          "content": "<h4>What it does</h4><p>End-to-end digital transformation support: initial technology diagnostics, personalized advisory roadmaps, technology provider matching and funding guidance.</p><h4>Target audience</h4><p>Entrepreneurs, self-employed professionals and SMEs (initially focused regionally, e.g. the Community of Madrid).</p><h4>Integrations &amp; partnerships</h4><p>Backed by public-private frameworks (such as Red.es initiatives) to drive the digital upgrade of local business ecosystems.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n14l",
+          "url": "https://oap.adigital.org",
+          "linkText": "oap.adigital.org",
+          "label": "oap.adigital.org",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n15": {
+      "id": "n15",
+      "label": "Confianza Online",
+      "x": -990,
+      "y": -352,
+      "parentId": "n2",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n16t",
+          "label": "Servicio Confianza Online",
+          "content": "<h4>What it does</h4><p>Builds consumer safety and trust in digital spaces as a self-regulation and ethical code framework for digital transactions, e-commerce and online advertising.</p><h4>Target audience</h4><p>E-commerce consumers and digital businesses wanting to display trust seals on their platforms.</p><h4>Integrations &amp; partnerships</h4><p>Co-founded and managed with other associations (like Autocontrol); a historic benchmark for e-commerce security in Spain.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n17l",
+          "url": "https://confianzaonline.es",
+          "linkText": "confianzaonline.es",
+          "label": "confianzaonline.es",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n18": {
+      "id": "n18",
+      "label": "Data Lab",
+      "x": -990,
+      "y": -264,
+      "parentId": "n2",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n19t",
+          "label": "Proyecto Data Lab",
+          "content": "<h4>What it does</h4><p>A data-sharing space for the digital economy, aggregating information from multiple sources so businesses can use data as a strategic resource, improve sector competitiveness and create new business models.</p><h4>Target audience</h4><p>Companies, data participants and tech implementers joining data spaces.</p><h4>Integrations &amp; partnerships</h4><p>Integrates with institutional programs like Spain's Kit Espacios de Datos and the Dirección General del Dato (Red.es).</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n20l",
+          "url": "https://datalab.adigital.org",
+          "linkText": "datalab.adigital.org",
+          "label": "datalab.adigital.org",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n21": {
+      "id": "n21",
+      "label": "Talento Digital",
+      "x": -990,
+      "y": -176,
+      "parentId": "n2",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n22t",
+          "label": "Iniciativa Observatorio de Talento Digital",
+          "content": "<h4>What it does</h4><p>Tech think-tank researching how AI and digital transformation redefine professional skills. Publishes annual digital talent barometers, video podcasts and strategic guides for workforce adaptation.</p><h4>Target audience</h4><p>Educational institutions, enterprise leaders, policymakers and professionals mapping digital career paths.</p><h4>Integrations &amp; partnerships</h4><p>Works with academic networks and business stakeholders (such as Digitech FP and industry associations).</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n23l",
+          "url": "https://isdi.education/es/observatorio-del-talento-digital",
+          "linkText": "Observatorio del Talento Digital",
+          "label": "Observatorio del Talento Digital",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n24": {
+      "id": "n24",
+      "label": "DigitalXBorder",
+      "x": -990,
+      "y": -88,
+      "parentId": "n2",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n25t",
+          "label": "Programa DigitalXBorder",
+          "content": "<h4>What it does</h4><p>Intensive executive immersion program on cross-border digital strategies, technology trends, AI application, operational excellence and scalable business growth.</p><h4>Target audience</h4><p>CEOs and enterprise leaders navigating continuous digital transformation.</p><h4>Integrations &amp; partnerships</h4><p>Jointly run by Adigital, EOI (Escuela de Organización Industrial) and ICEX, with insights from experts at Google Cloud, AWS, IBM, Telefónica and Microsoft.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n26l",
+          "url": "https://digitalxborder.com",
+          "linkText": "digitalxborder.com",
+          "label": "digitalxborder.com",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n27": {
+      "id": "n27",
+      "label": "Premios Adigital",
+      "x": -990,
+      "y": 0,
+      "parentId": "n2",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n28t",
+          "label": "Iniciativa Premios Adigital",
+          "content": "<h4>What it does</h4><p>Recognizes excellence, innovation and outstanding contributions to the digital economy, spotlighting pioneering projects and leaders in the tech ecosystem.</p><h4>Target audience</h4><p>Innovators, startups, scale-ups and enterprises contributing significantly to digital development.</p><h4>Integrations &amp; partnerships</h4><p>Integrated within Adigital's broader community events and annual ecosystem gatherings.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n29l",
+          "url": "https://premiosadigital.org",
+          "linkText": "premiosadigital.org",
+          "label": "premiosadigital.org",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n30": {
+      "id": "n30",
+      "label": "Recupera dominio",
+      "x": -990,
+      "y": 88,
+      "parentId": "n2",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n31t",
+          "label": "Servicio Recupera tu dominio",
+          "content": "<h4>What it does</h4><p>Out-of-court dispute resolution procedures (DRP) for .es domain names, helping rightful owners claim domains registered or used in bad faith.</p><h4>Target audience</h4><p>Individuals, organizations and brand holders facing domain name disputes.</p><h4>Integrations &amp; partnerships</h4><p>Accredited and operated with Red.es (the public entity managing internet domains in Spain) alongside institutions like WIPO.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n32l",
+          "url": "https://recuperatudominio.org",
+          "linkText": "recuperatudominio.org",
+          "label": "recuperatudominio.org",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n33": {
+      "id": "n33",
+      "label": "Digital Standards",
+      "x": -990,
+      "y": 176,
+      "parentId": "n2",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n34t",
+          "label": "Certificación Digital Standards",
+          "content": "<h4>What it does</h4><p>Independent entity strengthening technology governance, issuing standards and certifications (such as algorithmic transparency) for secure and responsible digital environments.</p><h4>Target audience</h4><p>Technology developers and corporations implementing digital systems who want verifiable governance frameworks.</p><h4>Integrations &amp; partnerships</h4><p>Created by Adigital as an independent standardization body aligned with European digital governance principles.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n35l",
+          "url": "https://digitalstandards.io",
+          "linkText": "digitalstandards.io",
+          "label": "digitalstandards.io",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n36": {
+      "id": "n36",
+      "label": "Digital Market",
+      "x": -990,
+      "y": 264,
+      "parentId": "n2",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n37t",
+          "label": "Certificación Digital Marketplace",
+          "content": "<h4>What it does</h4><p>B2B matching directory and platform connecting enterprises with verified digital service providers to boost productivity and competitiveness.</p><h4>Target audience</h4><p>Businesses looking to securely source vetted technology vendors and digital solution providers.</p><h4>Integrations &amp; partnerships</h4><p>Closely linked with Adigital's SME support infrastructure and innovation ecosystems.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n38l",
+          "url": "https://digitalmarketplace.es",
+          "linkText": "digitalmarketplace.es",
+          "label": "digitalmarketplace.es",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n2": {
+      "id": "n2",
+      "label": "Programs",
+      "x": -660,
+      "y": -220,
+      "parentId": "n1",
+      "bgColor": "#2e58cd",
+      "textColor": "#ffffff",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n39t",
+          "label": "Adigital programs & services",
+          "content": "<p>Programs, services and initiatives shown on the Adigital portal.</p>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": [
+        "n3",
+        "n6",
+        "n9",
+        "n12",
+        "n15",
+        "n18",
+        "n21",
+        "n24",
+        "n27",
+        "n30",
+        "n33",
+        "n36"
+      ]
+    },
+    "n41": {
+      "id": "n41",
+      "label": "esCommerce",
+      "x": -990,
+      "y": 352,
+      "parentId": "n40",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n42t",
+          "label": "Asociación esCommerce",
+          "content": "<p>The Spanish Electronic Commerce Association, bringing together digital retail and e-commerce players to represent their regulatory and economic interests.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n43l",
+          "url": "https://escommerce.org",
+          "linkText": "escommerce.org",
+          "label": "escommerce.org",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n44": {
+      "id": "n44",
+      "label": "EsTech",
+      "x": -990,
+      "y": 440,
+      "parentId": "n40",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n45t",
+          "label": "Asociación EsTech",
+          "content": "<p>Represents high-growth tech companies, scale-ups and unicorns in Spain, highlighting their impact on the new economic model.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n46l",
+          "url": "https://es-tech.es",
+          "linkText": "es-tech.es",
+          "label": "es-tech.es",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n47": {
+      "id": "n47",
+      "label": "CEX",
+      "x": -990,
+      "y": 528,
+      "parentId": "n40",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n48t",
+          "label": "Asociación CEX",
+          "content": "<p>The Customer Experience Companies Association, representing customer care, contact center and client interaction management firms.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n49l",
+          "url": "https://asociacioncex.org",
+          "linkText": "asociacioncex.org",
+          "label": "asociacioncex.org",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n50": {
+      "id": "n50",
+      "label": "Jdigital",
+      "x": -990,
+      "y": 616,
+      "parentId": "n40",
+      "bgColor": "#7497cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n51t",
+          "label": "Asociación Jdigital",
+          "content": "<p>The Spanish Digital Gaming Association, representing legally licensed online gambling and digital betting operators.</p>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n52l",
+          "url": "https://jdigital.es",
+          "linkText": "jdigital.es",
+          "label": "jdigital.es",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n40": {
+      "id": "n40",
+      "label": "Sector groups",
+      "x": -660,
+      "y": 484,
+      "parentId": "n1",
+      "bgColor": "#2e58cd",
+      "textColor": "#ffffff",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n53t",
+          "label": "Associated sector groups",
+          "content": "<p>Sector associations linked to Adigital.</p>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": [
+        "n41",
+        "n44",
+        "n47",
+        "n50"
+      ]
+    },
+    "n1": {
+      "id": "n1",
+      "label": "Adigital",
+      "x": -330,
+      "y": 132,
+      "parentId": "root",
+      "bgColor": "#2e58cd",
+      "textColor": "#ffffff",
+      "lineColor": "#2e58cd",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n54t",
+          "label": "Adigital (Asociación Española de la Economía Digital)",
+          "content": "<p>Operates out of Barcelona and acts as a primary association shaping digital agendas, public policy frameworks for the digital economy, and tech ecosystem transformation across Spain and Catalonia.</p><ul><li>Focuses on regulatory digital frameworks, data governance and public-private digital initiatives.</li><li>Collaborates with policymakers and civil organizations on digital transformation strategies.</li><li>Located on Avenida Diagonal in Barcelona, serving as a hub for digital economy stakeholders.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [
+        {
+          "id": "n55l",
+          "url": "https://www.adigital.org/",
+          "linkText": "adigital.org",
+          "label": "adigital.org",
+          "labels": []
+        }
+      ],
+      "attachments": [],
+      "labels": [],
+      "children": [
+        "n2",
+        "n40"
+      ]
+    },
+    "n57": {
+      "id": "n57",
+      "label": "Drets Humans Cat.",
+      "x": 660,
+      "y": -662,
+      "parentId": "n56",
+      "bgColor": "#de627c",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n58t",
+          "label": "Institut de Drets Humans de Catalunya",
+          "content": "<p>In Ciutat Vella, Barcelona. Dedicated to promoting civic rights, democratic engagement and public accountability in digital environments.</p><ul><li>Advocates for human rights safeguards in modern digital public administration and surveillance technologies.</li><li>Conducts public seminars, research and advocacy on digital ethics and civic freedoms.</li><li>Engages with regional civil society networks across Catalonia.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n59": {
+      "id": "n59",
+      "label": "Irídia",
+      "x": 660,
+      "y": -574,
+      "parentId": "n56",
+      "bgColor": "#de627c",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n60t",
+          "label": "Irídia, Centre per la Defensa dels Drets Humans",
+          "content": "<p>Located in Sants-Montjuïc, Barcelona. Focuses on defending civil liberties, public transparency and institutional accountability.</p><ul><li>Promotes rights-based frameworks on public surveillance, algorithmic transparency and digital policing tools.</li><li>Provides legal and social advocacy support to defend civil rights in physical and digital public spaces.</li><li>Works closely with grassroots community networks throughout Catalonia.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n61": {
+      "id": "n61",
+      "label": "Dincat",
+      "x": 660,
+      "y": -486,
+      "parentId": "n56",
+      "bgColor": "#de627c",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n62t",
+          "label": "Dincat",
+          "content": "<p>Prominent Catalan federation representing social entities and programs focused on inclusion, accessibility and digital empowerment.</p><ul><li>Implements social inclusion programs with digital literacy and assistive technology access.</li><li>Advocates for inclusive digital public services and accessible digital administration for vulnerable groups.</li><li>Centrally located in the Eixample district of Barcelona, coordinating regional support networks.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n56": {
+      "id": "n56",
+      "label": "Civic & rights",
+      "x": 330,
+      "y": -574,
+      "parentId": "root",
+      "bgColor": "#ae2948",
+      "textColor": "#ffffff",
+      "lineColor": "#ae2948",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n63t",
+          "label": "Civic & human rights organizations (Barcelona)",
+          "content": "<p>Barcelona organizations working on civic rights, accountability and inclusion in digital public life.</p>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": [
+        "n57",
+        "n59",
+        "n61"
+      ]
+    },
+    "n65": {
+      "id": "n65",
+      "label": "Fundació Maresme",
+      "x": 660,
+      "y": -338,
+      "parentId": "n64",
+      "bgColor": "#a9bd6f",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n66t",
+          "label": "Fundació El Maresme",
+          "content": "<p>Based in Mataró. Runs comprehensive community and social programs supporting local integration and vocational development.</p><ul><li>Develops local community programs, training initiatives and social support services.</li><li>Offers occupational and digital skill-building workshops tailored to community needs in El Maresme.</li><li>Deeply rooted in local Maresme infrastructure, providing direct regional assistance.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n67": {
+      "id": "n67",
+      "label": "PIMEC Maresme",
+      "x": 660,
+      "y": -250,
+      "parentId": "n64",
+      "bgColor": "#a9bd6f",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n68t",
+          "label": "PIMEC Maresme - Barcelonès Nord",
+          "content": "<p>Situated in the TecnoCampus in Mataró. Supports regional digital agendas, modernization and entrepreneurial digital programs.</p><ul><li>Facilitates digital transformation programs, advisory services and digital agenda implementation for local professionals and entities.</li><li>Operates within the TecnoCampus innovation ecosystem in Maresme.</li><li>Connects local technology initiatives with broader regional economic strategies.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n69": {
+      "id": "n69",
+      "label": "TecnoCampus",
+      "x": 660,
+      "y": -162,
+      "parentId": "n64",
+      "bgColor": "#a9bd6f",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n70t",
+          "label": "TecnoCampus (Mataró)",
+          "content": "<p>Regional university park and innovation hub in Mataró driving digital agendas, technology transfer and startup incubation across the Maresme region.</p><ul><li>Brings together technology enterprises, researchers and entrepreneurs working on digital transformation and regional innovation.</li><li>Regularly hosts tech forums, digital policy discussions and collaborative workshops relevant to digital public life.</li><li>Offers networking pathways for individuals and groups developing tech-focused civic projects or digital resilience strategies.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n71": {
+      "id": "n71",
+      "label": "Consejo Comarcal",
+      "x": 660,
+      "y": -74,
+      "parentId": "n64",
+      "bgColor": "#a9bd6f",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n72t",
+          "label": "Consejo Comarcal del Maresme",
+          "content": "<p>Supra-municipal governing body in Mataró coordinating social programs, digital administration and public service policies across all Maresme municipalities.</p><ul><li>Manages regional social assistance frameworks, employment initiatives and county-wide digital agenda projects.</li><li>Coordinates inter-municipal cooperation for public programs, digital infrastructure and community welfare.</li><li>Facilitates engagement with regional public administration and civil society networks.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n64": {
+      "id": "n64",
+      "label": "Maresme region",
+      "x": 330,
+      "y": -206,
+      "parentId": "root",
+      "bgColor": "#64872b",
+      "textColor": "#ffffff",
+      "lineColor": "#64872b",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n73t",
+          "label": "Maresme regional organizations",
+          "content": "<p>Organizations in and around Mataró supporting digital agendas, training and social programs across El Maresme.</p>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": [
+        "n65",
+        "n67",
+        "n69",
+        "n71"
+      ]
+    },
+    "n75": {
+      "id": "n75",
+      "label": "Ayuntamiento",
+      "x": 660,
+      "y": 74,
+      "parentId": "n74",
+      "bgColor": "#ea9770",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n76t",
+          "label": "Ayuntamiento de Canet de Mar",
+          "content": "<p>Primary municipal administrative hub for local governance, civic participation and community programs in Canet de Mar.</p><ul><li>Coordinates local digital modernization efforts, public administration channels and civic engagement portals.</li><li>Direct administrative entry point for local social welfare, community grants and municipal public life initiatives.</li><li>Partners with regional entities to roll out public digital services and local civic frameworks.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n77": {
+      "id": "n77",
+      "label": "Biblioteca",
+      "x": 660,
+      "y": 162,
+      "parentId": "n74",
+      "bgColor": "#ea9770",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n78t",
+          "label": "Biblioteca de Canet de Mar — P. Gual i Pujadas",
+          "content": "<p>Community and educational focal point, frequently hosting digital literacy workshops, public internet access and community learning spaces.</p><ul><li>Provides residents open access to digital tools, public Wi-Fi and computer workstations.</li><li>Hosts community educational sessions, digital inclusion programs and cultural events.</li><li>Neutral meeting ground for local groups and citizens interested in public education and civic literacy.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n74": {
+      "id": "n74",
+      "label": "Canet de Mar",
+      "x": 330,
+      "y": 118,
+      "parentId": "root",
+      "bgColor": "#d35e25",
+      "textColor": "#ffffff",
+      "lineColor": "#d35e25",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n79t",
+          "label": "Canet de Mar (local)",
+          "content": "<p>Local entry points in Canet de Mar.</p>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": [
+        "n75",
+        "n77"
+      ]
+    },
+    "n82": {
+      "id": "n82",
+      "label": "Joyor",
+      "x": 990,
+      "y": 310,
+      "parentId": "n81",
+      "bgColor": "#52c1cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n83t",
+          "label": "Joyor E-Moving S.L.",
+          "content": "<p>Spanish brand with its European headquarters and logistics center in Mataró. Also runs a sales and repair shop in Barcelona (Joyor Scooter Oficial).</p><ul><li><b>Product line:</b> lightweight, folding stand-up patinetes (Y-Series, S-Series, T-Series) for urban commuting and longer ranges.</li><li><b>Local engineering &amp; compliance:</b> the Mataró team manages European distribution, design specifications and Spanish DGT (VMP) certification; dedicated retail and repair hub in Barcelona's Eixample district.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n84": {
+      "id": "n84",
+      "label": "Urban motion",
+      "x": 990,
+      "y": 398,
+      "parentId": "n81",
+      "bgColor": "#52c1cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n85t",
+          "label": "Urban motion",
+          "content": "<p>Barcelona-based brand operating from L'Hospitalet de Llobregat, developing its own urban electric scooters and e-bikes.</p><ul><li><b>Product line:</b> practical, commuter-focused stand-up patinetes tailored to Spanish urban regulations and daily city use.</li><li><b>Local operations:</b> brand design, assembly/quality checks, direct sales and technical servicing in the Barcelona metropolitan area.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n81": {
+      "id": "n81",
+      "label": "Stand-up scooters",
+      "x": 660,
+      "y": 354,
+      "parentId": "n80",
+      "bgColor": "#1c7f92",
+      "textColor": "#ffffff",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": [
+        "n82",
+        "n84"
+      ]
+    },
+    "n87": {
+      "id": "n87",
+      "label": "EcoXtrem",
+      "x": 990,
+      "y": 486,
+      "parentId": "n86",
+      "bgColor": "#52c1cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n88t",
+          "label": "EcoXtrem Barcelona",
+          "content": "<p>Barcelona-based brand that designs, imports and distributes DGT-certified stand-up patinetes and compact three-wheeled mobility scooters.</p><ul><li><b>TopMate ES32 alternatives:</b> lightweight folding three-wheelers with seats and backrests (e.g. EcoXtrem Triciclo Eléctrico T3 and 500W models), built for compact storage, grocery runs and stability.</li><li><b>Stand-up scooters:</b> rugged and urban two-wheeled patinetes (Bison GT, M41 Tank series) adapted to local DGT road rules.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n89": {
+      "id": "n89",
+      "label": "Sabway / Careway",
+      "x": 990,
+      "y": 574,
+      "parentId": "n86",
+      "bgColor": "#52c1cc",
+      "textColor": "#0f1117",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n90t",
+          "label": "Sabway (Sabadell) — with sub-brand Careway",
+          "content": "<p>Catalan personal mobility company founded in the Barcelona area, with a large network of local workshops. Headquarters: SABWAY Sabadell (shop and repair workshop; VMP plates and insurance).</p><ul><li><b>Product line:</b> its own DGT-homologated stand-up patinetes plus a reduced-mobility sub-brand, Careway.</li><li><b>Folding trikes:</b> Careway Fold and Lite Travel — ultra-compact foldable electric tricycles with seats, close to the TopMate ES32 in portability and footprint, backed by local spare parts and battery repair workshops across Barcelona.</li></ul>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": []
+    },
+    "n86": {
+      "id": "n86",
+      "label": "Folding trikes",
+      "x": 660,
+      "y": 530,
+      "parentId": "n80",
+      "bgColor": "#1c7f92",
+      "textColor": "#ffffff",
+      "lineColor": "inherit",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": [
+        "n87",
+        "n89"
+      ]
+    },
+    "n80": {
+      "id": "n80",
+      "label": "Electric transport",
+      "x": 330,
+      "y": 442,
+      "parentId": "root",
+      "bgColor": "#1c7f92",
+      "textColor": "#ffffff",
+      "lineColor": "#1c7f92",
+      "shape": "rounded",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "n91t",
+          "label": "Electric transportation",
+          "content": "<p>Companies based in El Maresme and the Barcelona metropolitan area focusing on stand-up electric scooters (patinetes eléctricos / VMPs) and compact folding electric tricycles for reduced mobility (similar in form factor to the TopMate ES32).</p><p>Note: these companies are headquartered in Catalonia and handle local design, specification, DGT homologation and distribution, but frame and component manufacturing is typically outsourced to partner factories in Asia.</p>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": [
+        "n81",
+        "n86"
+      ]
+    },
+    "root": {
+      "id": "root",
+      "label": "digital-oportunities",
+      "x": 0,
+      "y": 0,
+      "parentId": null,
+      "bgColor": "#5b8cff",
+      "textColor": "#ffffff",
+      "lineColor": "#5b8cff",
+      "shape": "circle",
+      "enclose": false,
+      "collapsed": false,
+      "crossLinks": [],
+      "notes": [
+        {
+          "id": "rootnote",
+          "label": "About this map",
+          "content": "<p>Research map built from the document <i>digital agendas NGOs Maresme + Barcelona</i>: digital-economy associations, civic and human-rights NGOs, regional and local organizations in El Maresme / Canet de Mar, and electric mobility companies.</p>",
+          "labels": []
+        }
+      ],
+      "links": [],
+      "attachments": [],
+      "labels": [],
+      "children": [
+        "n56",
+        "n64",
+        "n74",
+        "n80",
+        "n1"
+      ]
+    }
+  },
+  "rootId": "root",
+  "mapBg": "",
+  "showArrows": true,
+  "showLines": true,
+  "showLabels": true,
+  "fontSize": 14,
+  "mapLabels": [
+    "Todo",
+    "Decision",
+    "Idea",
+    "Question",
+    "Important",
+    "Reference"
+  ]
+}
